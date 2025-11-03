@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <nav>
+            <p>Logged in as: <%= user.local.email %></p>
+            <a href="/logout">Logout</a>
+        </nav>
+
+        <h1>Connect 4</h1>
+        <h2 id="turn-text">Player Red's Turn</h2>
+
+        <div id="board"></div>
+
+        <div class="controls">
+        <button id="reset-btn">Restart Game</button>
+        </div>
+    </main>
+
+    <script src="/main.js"></script>
+
+</body>
+</html>

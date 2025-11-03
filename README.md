@@ -1,6 +1,6 @@
-# Savage-Auth Project
+# Connect 4
 
-A full-stack web application that allows users to **sign up, log in, and interact on a message board**. Users can post messages, give thumbs up/down, and manage their accounts by signing in, logging out, and creating new accounts!.
+A full-stack web application that allows users to play each other locally, in Connect 4!
 
 ## Tech Stack
 
@@ -9,4 +9,9 @@ A full-stack web application that allows users to **sign up, log in, and interac
 - **Authentication:** Passport.js
 - **Frontend:** EJS templating, HTML, CSS!
 
-![Savage Auth Poster](public/img/savageauth.jpg)
+## What I Learned
+- Learned how to check win conditions for each row/column/diagonal side. 
+- Learned how to place an X or O anywhere on the board 
+
+![connect board](public/img/connectboard.jpg)
+
